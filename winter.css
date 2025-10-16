@@ -1,0 +1,44 @@
+.menu a {
+font-size: 15px;
+color: #fff;
+}
+.grid{
+display: grid;
+grid-template-columns: repeat(5,1fr);
+margin: 80px;
+align-items: center;
+grid-gap: 50px;
+}
+img{
+object-fit: cover;
+}
+.grid > article{
+box-shadow: 10px 5px 5px 0px black;
+border-radius: 20px;
+text-align: center;
+background: whitesmoke;
+width: 300px;
+transition: transform;
+cursor: grab;
+}
+.grid > article img{
+border-top-left-radius: 30px;
+border-top-right-radius: 30px;
+width: 100%;
+}
+.konten{
+text-transform: uppercase;
+font-style: oblique;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.grid > article:hover{
+}
+@media (max-width:1000px){
+.grid{
+grid-template-columns: repeat(4,1fr);
+}
+}
+@media (max-width:800px){
+.grid{
+grid-template-columns: repeat(4,1fr);
+}
